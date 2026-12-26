@@ -1,50 +1,33 @@
-# Tessa Nejla Ayvazoglu
+<img src="assets/header.svg" width="100%" alt="Tessa Nejla Ayvazoglu. From mainframe banking to secure AI systems. Founder of VirtexAI, Waterloo, Ontario.">
 
-Founder of **VirtexAI**, an AI consulting and development studio in Waterloo, Ontario.
-17+ years in enterprise banking software (COBOL, CICS, DB2, z/OS), now building secure, applied AI systems.
+I spent 17+ years building enterprise banking software with COBOL, CICS and DB2 on z/OS. Today I build AI systems that
+stay auditable, access-controlled and under human oversight.
 
-## Featured projects
+[Portfolio site](https://tessaayv79.github.io) · [LinkedIn](https://linkedin.com/in/tessa-nejla-ayvazoglu)
 
-| Project | What it does | Stack |
-|---|---|---|
-| [aegis-soc](https://github.com/TessaAyv79/aegis-soc) | Governed AI agents for a bank's security operations | Python |
-| [newstart-canada](https://github.com/TessaAyv79/newstart-canada) | Settlement and career platform for newcomers to Canada | FastAPI, React, PostgreSQL |
-| [azure-bicep-web-platform](https://github.com/TessaAyv79/azure-bicep-web-platform) | Highly available Azure platform as code | Bicep, Azure |
-| [stockseeker](https://github.com/TessaAyv79/stockseeker) | Stock analysis dashboard with forecasting models | Streamlit, Keras, Flask |
-| [california-housing-analysis](https://github.com/TessaAyv79/california-housing-analysis) | House price regression with explanations | XGBoost, SHAP |
+## Selected work
 
-## AI security
+<a href="https://github.com/TessaAyv79/aegis-soc"><img src="assets/aegis-soc.svg" width="49%" alt="AEGIS-SOC: governed AI agents for bank security operations"></a>
+<a href="https://github.com/TessaAyv79/aegis-x"><img src="assets/aegis-x.svg" width="49%" alt="AEGIS-X: policy gateway for AI coding agents"></a>
+<a href="https://github.com/TessaAyv79/argus-cti"><img src="assets/argus-cti.svg" width="49%" alt="ARGUS-CTI: verified language-model threat intelligence"></a>
+<a href="https://github.com/TessaAyv79/aegis-kg"><img src="assets/aegis-kg.svg" width="49%" alt="AEGIS-KG: threat intelligence knowledge graph"></a>
+<a href="https://github.com/TessaAyv79/aegis-fed"><img src="assets/aegis-fed.svg" width="49%" alt="AEGIS-FED: federated ransomware detection"></a>
+<a href="https://github.com/TessaAyv79/azure-bicep-web-platform"><img src="assets/azure-bicep.svg" width="49%" alt="Azure Web Platform: infrastructure as code with Bicep"></a>
+<a href="https://github.com/TessaAyv79/safeplayai-capstone-ml"><img src="assets/safeplayai.svg" width="49%" alt="SafePlayAI: scam message detection"></a>
+<a href="https://github.com/TessaAyv79/stockseeker"><img src="assets/stockseeker.svg" width="49%" alt="StockSeeker: stock analysis dashboard"></a>
+
+## More projects
 
 | Project | Focus |
 |---|---|
-| [aegis-soc](https://github.com/TessaAyv79/aegis-soc) | Multi-agent security operations with human approval |
-| [aegis-x](https://github.com/TessaAyv79/aegis-x) | Policy gateway for AI coding agents |
-| [argus-cti](https://github.com/TessaAyv79/argus-cti) | Language models in the threat intelligence lifecycle |
-| [aegis-kg](https://github.com/TessaAyv79/aegis-kg) | Threat intelligence knowledge graph |
-| [aegis-fed](https://github.com/TessaAyv79/aegis-fed) | Privacy-preserving federated ransomware detection |
+| [newstart-canada](https://github.com/TessaAyv79/newstart-canada) | Settlement and career platform for newcomers to Canada (FastAPI, React, PostgreSQL) |
 | [secure-software-labs](https://github.com/TessaAyv79/secure-software-labs) | Encryption, access control, integrity and secure coding |
-
-## Cloud and full stack
-
-| Project | Focus |
-|---|---|
-| [azure-bicep-web-platform](https://github.com/TessaAyv79/azure-bicep-web-platform) | Highly available Azure platform as code |
-| [newstart-canada](https://github.com/TessaAyv79/newstart-canada) | Settlement and career platform for newcomers |
 | [flask-realtime-iot](https://github.com/TessaAyv79/flask-realtime-iot) | MQTT and WebSocket data streaming |
-
-## Machine learning and data
-
-| Project | Focus |
-|---|---|
-| [safeplayai-capstone-ml](https://github.com/TessaAyv79/safeplayai-capstone-ml) | Scam message detection: EDA and model comparison |
-| [stockseeker](https://github.com/TessaAyv79/stockseeker) | Stock analysis dashboard with forecasting models |
 | [rl-stock-trading](https://github.com/TessaAyv79/rl-stock-trading) | Q-Learning, SARSA, DQN and Double DQN |
-| [stock-market-eda](https://github.com/TessaAyv79/stock-market-eda) | Exploratory analysis of technology stocks |
 | [california-housing-analysis](https://github.com/TessaAyv79/california-housing-analysis) | House price regression with XGBoost and SHAP |
 | [salmon-weight-estimation](https://github.com/TessaAyv79/salmon-weight-estimation) | Weight estimation from images and measurements |
+| [stock-market-eda](https://github.com/TessaAyv79/stock-market-eda) | Exploratory analysis of technology stocks |
 
-## VirtexAI products
+## In private development
 
-**SafePlayAI:** scam and phishing detection for online gaming chats. In private development.
-
-[LinkedIn](https://linkedin.com/in/tessa-nejla-ayvazoglu)
+**SafePlayAI Cloud Guard:** scam and phishing detection for online gaming chats, by VirtexAI.
