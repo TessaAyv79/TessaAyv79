@@ -7,7 +7,7 @@ Founder of **VirtexAI**, an AI consulting and development studio in Waterloo, On
 
 | Project | What it does | Stack |
 |---|---|---|
-| [safeplayai-cloudguard](https://github.com/TessaAyv79/safeplayai-cloudguard) | Detects scam and phishing messages in gaming chats | FastAPI, scikit-learn, Docker |
+| [aegis-soc](https://github.com/TessaAyv79/aegis-soc) | Governed AI agents for a bank's security operations | Python |
 | [newstart-canada](https://github.com/TessaAyv79/newstart-canada) | Settlement and career platform for newcomers to Canada | FastAPI, React, PostgreSQL |
 | [azure-bicep-web-platform](https://github.com/TessaAyv79/azure-bicep-web-platform) | Highly available Azure platform as code | Bicep, Azure |
 | [stockseeker](https://github.com/TessaAyv79/stockseeker) | Stock analysis dashboard with forecasting models | Streamlit, Keras, Flask |
@@ -15,13 +15,13 @@ Founder of **VirtexAI**, an AI consulting and development studio in Waterloo, On
 
 ## Projects by program
 
-### Humber Polytechnic: Master's in Cybersecurity (in progress)
+Projects without a link are available on request.
 
-These repositories are private while the program is in progress. Code walkthroughs are available on request.
+### Humber Polytechnic: Master's in Cybersecurity (in progress)
 
 | Project | Focus |
 |---|---|
-| **aegis-soc** | Multi-agent security operations with human approval |
+| [aegis-soc](https://github.com/TessaAyv79/aegis-soc) | Multi-agent security operations with human approval |
 | **aegis-x** | Policy gateway for AI coding agents |
 | **argus-cti** | Language models in the threat intelligence lifecycle |
 | **aegis-kg** | Threat intelligence knowledge graph |
@@ -33,8 +33,7 @@ These repositories are private while the program is in progress. Code walkthroug
 | Project | Focus |
 |---|---|
 | [azure-bicep-web-platform](https://github.com/TessaAyv79/azure-bicep-web-platform) | Highly available Azure platform as code |
-| [safeplayai-serverless](https://github.com/TessaAyv79/safeplayai-serverless) | Azure Functions, Service Bus and Cosmos DB |
-| [safeplayai-cloudguard](https://github.com/TessaAyv79/safeplayai-cloudguard) | Applied project: scam detection API and dashboard |
+| **safeplayai-serverless** | Azure Functions, Service Bus and Cosmos DB |
 | [newstart-canada](https://github.com/TessaAyv79/newstart-canada) | Team effectiveness project: newcomer platform |
 | [flask-realtime-iot](https://github.com/TessaAyv79/flask-realtime-iot) | MQTT and WebSocket data streaming |
 
