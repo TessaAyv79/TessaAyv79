@@ -13,11 +13,7 @@ Founder of **VirtexAI**, an AI consulting and development studio in Waterloo, On
 | [stockseeker](https://github.com/TessaAyv79/stockseeker) | Stock analysis dashboard with forecasting models | Streamlit, Keras, Flask |
 | [california-housing-analysis](https://github.com/TessaAyv79/california-housing-analysis) | House price regression with explanations | XGBoost, SHAP |
 
-## Projects by program
-
-Projects without a link are available on request.
-
-### Humber Polytechnic: Master's in Cybersecurity (in progress)
+## AI security
 
 | Project | Focus |
 |---|---|
@@ -28,21 +24,15 @@ Projects without a link are available on request.
 | [aegis-fed](https://github.com/TessaAyv79/aegis-fed) | Privacy-preserving federated ransomware detection |
 | [secure-software-labs](https://github.com/TessaAyv79/secure-software-labs) | Encryption, access control, integrity and secure coding |
 
-### Algonquin College: Cloud Development and Operations
+## Cloud and full stack
 
 | Project | Focus |
 |---|---|
 | [azure-bicep-web-platform](https://github.com/TessaAyv79/azure-bicep-web-platform) | Highly available Azure platform as code |
-| **safeplayai-serverless** | Azure Functions, Service Bus and Cosmos DB |
-| [newstart-canada](https://github.com/TessaAyv79/newstart-canada) | Team effectiveness project: newcomer platform |
+| [newstart-canada](https://github.com/TessaAyv79/newstart-canada) | Settlement and career platform for newcomers |
 | [flask-realtime-iot](https://github.com/TessaAyv79/flask-realtime-iot) | MQTT and WebSocket data streaming |
 
-### Lambton College: Cybersecurity
-
-Digital forensics, Linux firewalls and VPN, operating system security and security policy.
-This work is report-based, and samples are available on request.
-
-### Conestoga College: Applied AI and Machine Learning
+## Machine learning and data
 
 | Project | Focus |
 |---|---|
@@ -50,14 +40,11 @@ This work is report-based, and samples are available on request.
 | [stockseeker](https://github.com/TessaAyv79/stockseeker) | Stock analysis dashboard with forecasting models |
 | [rl-stock-trading](https://github.com/TessaAyv79/rl-stock-trading) | Q-Learning, SARSA, DQN and Double DQN |
 | [stock-market-eda](https://github.com/TessaAyv79/stock-market-eda) | Exploratory analysis of technology stocks |
-| [ml-foundations-coursework](https://github.com/TessaAyv79/ml-foundations-coursework) | Machine learning labs |
-| [ml-foundations-mnist](https://github.com/TessaAyv79/ml-foundations-mnist) | Classification metrics on MNIST |
-
-### Other data science work
-
-| Project | Focus |
-|---|---|
 | [california-housing-analysis](https://github.com/TessaAyv79/california-housing-analysis) | House price regression with XGBoost and SHAP |
 | [salmon-weight-estimation](https://github.com/TessaAyv79/salmon-weight-estimation) | Weight estimation from images and measurements |
+
+## VirtexAI products
+
+**SafePlayAI:** scam and phishing detection for online gaming chats. In private development.
 
 [LinkedIn](https://linkedin.com/in/tessa-nejla-ayvazoglu)
