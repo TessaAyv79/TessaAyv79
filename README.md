@@ -22,11 +22,11 @@ Projects without a link are available on request.
 | Project | Focus |
 |---|---|
 | [aegis-soc](https://github.com/TessaAyv79/aegis-soc) | Multi-agent security operations with human approval |
-| **aegis-x** | Policy gateway for AI coding agents |
-| **argus-cti** | Language models in the threat intelligence lifecycle |
-| **aegis-kg** | Threat intelligence knowledge graph |
-| **aegis-fed** | Privacy-preserving federated ransomware detection |
-| **secure-software-labs** | Encryption, access control, integrity and secure coding |
+| [aegis-x](https://github.com/TessaAyv79/aegis-x) | Policy gateway for AI coding agents |
+| [argus-cti](https://github.com/TessaAyv79/argus-cti) | Language models in the threat intelligence lifecycle |
+| [aegis-kg](https://github.com/TessaAyv79/aegis-kg) | Threat intelligence knowledge graph |
+| [aegis-fed](https://github.com/TessaAyv79/aegis-fed) | Privacy-preserving federated ransomware detection |
+| [secure-software-labs](https://github.com/TessaAyv79/secure-software-labs) | Encryption, access control, integrity and secure coding |
 
 ### Algonquin College: Cloud Development and Operations
 
