@@ -46,6 +46,7 @@ This work is report-based, and samples are available on request.
 
 | Project | Focus |
 |---|---|
+| [safeplayai-capstone-ml](https://github.com/TessaAyv79/safeplayai-capstone-ml) | Scam message detection: EDA and model comparison |
 | [stockseeker](https://github.com/TessaAyv79/stockseeker) | Stock analysis dashboard with forecasting models |
 | [rl-stock-trading](https://github.com/TessaAyv79/rl-stock-trading) | Q-Learning, SARSA, DQN and Double DQN |
 | [stock-market-eda](https://github.com/TessaAyv79/stock-market-eda) | Exploratory analysis of technology stocks |
